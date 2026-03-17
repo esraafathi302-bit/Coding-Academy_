@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Coding Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+    <img src="https://i.postimg.cc/jqnk1BCk/Screenshot.png" class="logo" alt="Logo">
+    <h1 class="neon">Coding Academy</h1>
+</header>
+
+<!-- Main Section -->
+<main class="main-section">
+    <h2 class="neon">Courses</h2>
+
+    <!-- Filter -->
+    <select id="filter" onchange="filterCourses()">
+        <option value="all">All</option>
+        <option value="beginner">Beginner</option>
+        <option value="intermediate">Intermediate</option>
+        <option value="advanced">Advanced</option>
+    </select>
+
+    <!-- Courses Cards -->
+    <div class="courses">
+        <a class="card beginner" href="https://youtube.com" target="_blank">
+            <img src="https://i.postimg.cc/9MYt3t5W/Code-with-programming-languages-Sticker-for-Sale-by-jwhijazi.jpg">
+            <h3>Front-End</h3>
+        </a>
+
+        <a class="card intermediate" href="https://youtube.com" target="_blank">
+            <img src="https://i.postimg.cc/tCMdH4f4/Professional-website.jpg">
+            <h3>Back-End</h3>
+        </a>
+
+        <a class="card beginner" href="https://youtube.com" target="_blank">
+            <img src="https://i.postimg.cc/rsp4vBNm/Language-Logos.jpg">
+            <h3>Python</h3>
+        </a>
+
+        <a class="card advanced" href="https://youtube.com" target="_blank">
+            <img src="https://i.postimg.cc/rsp4vBNm/Language-Logos.jpg">
+            <h3>C++</h3>
+        </a>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>&copy; 2026 Coding Academy. All rights reserved.</p>
+    <p>Contact us: info@codingacademy.com</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
